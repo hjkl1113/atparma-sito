@@ -1,18 +1,18 @@
 {
-  "data": "2026-11-27",
-  "data_label": "settimana dal 25 al 27 novembre",
+  "data": "2026-12-04",
+  "data_label": "settimana dal 2 al 4 dicembre",
   "periodo": "settimanale",
   "file": "/notiziario/latest.m4a",
-  "durata_sec": 142,
+  "durata_sec": 130,
   "n_news": 8,
   "titoli": [
-    "Rottamazione: rate del 30 novembre pagabili fino al 7 dicembre",
-    "Dichiarazione dei redditi 2026 non inviata: in arrivo le lettere del Fisco",
-    "Iva, fatture a cavallo d'anno: detrazione solo dal ricevimento",
-    "Prima casa: agevolazione ok se l'immobile posseduto è inagibile",
-    "Cedolare secca anche se l'inquilino è un'impresa: sì della Cassazione",
-    "Cartelle esattoriali: il Covid non proroga i termini del Fisco",
-    "Codice della crisi: esdebitazione più semplice e auto salva",
-    "Incentivo \"ON\" a tasso zero: sportello chiuso dal 1° dicembre"
+    "Partita IVA online: apertura fai-da-te per professionisti e artisti",
+    "Riacquisto prima casa: chiarimenti sul credito d'imposta",
+    "Ape sociale dal 2027 anche ai lavoratori contributivi puri",
+    "Trasferte: il viaggio può contare come orario di lavoro",
+    "Ecobonus: possibili ritocchi ai tetti di spesa per il 2027",
+    "Scadenze fiscali di dicembre: un mese fitto di appuntamenti",
+    "Prima casa: la falsa dichiarazione di residenza non si corregge dopo",
+    "Condoni edilizi: proposta per chiudere le pratiche entro il 2028"
   ]
 }
