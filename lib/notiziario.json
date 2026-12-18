@@ -1,18 +1,18 @@
 {
-  "data": "2026-12-11",
-  "data_label": "settimana dal 10 al 11 dicembre",
+  "data": "2026-12-18",
+  "data_label": "settimana dal 16 al 18 dicembre",
   "periodo": "settimanale",
   "file": "/notiziario/latest.m4a",
-  "durata_sec": 160,
+  "durata_sec": 150,
   "n_news": 8,
   "titoli": [
-    "Canoni di locazione non dichiarati: accertamenti spesso errati",
-    "Cartelle esattoriali: dal 2027 rateizzazione fino a 96 rate",
-    "Rottamazione tributi locali: somme dovute comunicate entro il 28.02.2027",
-    "Concordato minore negato a chi non versa le imposte per anni",
-    "Cartelle esattoriali: stop alle notifiche durante le feste 2026",
-    "Rottamazione cartelle enti locali: domande entro il 15 dicembre",
-    "Master universitario: detrazione 19% anche sulla quota alla fondazione",
-    "Bonus colonnine 2026: domande al via dall'11 dicembre"
+    "Cedolare secca: opzione comunicabile con clausola nel contratto",
+    "Compensazioni in F24: verso il blocco con debiti oltre 30.000 euro",
+    "Interesse legale al 3,4%: ravvedimento più caro dal 2027",
+    "Stop UE alla definizione agevolata delle liti IVA",
+    "Rottamazione-quinquies enti locali: le date da segnare in agenda",
+    "Mensa e scuolabus pagati al Comune entrano nel 730 precompilato",
+    "Edilizia: confermata per il 2026 la riduzione contributiva dell'11,5%",
+    "Debiti del condominio: chi è in regola può opporsi al precetto"
   ]
 }
